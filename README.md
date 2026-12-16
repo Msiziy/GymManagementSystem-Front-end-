@@ -205,11 +205,9 @@ The trainer interface supports training-related activities, including:
 
 ## Application Screenshots
 
-The following screenshots are included in [`docs/screenshots`](docs/screenshots/).
-
 ### Login
 
-![UKZN Gym Management System login screen](docs/screenshots/login-screen.png)
+![Alt text](https://github.com/Msiziy/GymManagementSystem-Front-end-/blob/28c634ca7df2edec1d002233518c726aa6d7db23/Gym%20Management%20System%20(3)/Gym%20Management%20System/Login.png)
 
 ### Manager Dashboard
 
