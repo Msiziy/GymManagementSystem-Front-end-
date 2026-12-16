@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1BFB27-DAB2-496B-8502-EC028EA7B5D6}|Gym Management System\\Gym Management System.csproj|c:\\users\\shama\\downloads\\gym management system (3)\\gym management system (3)\\gym management system\\gym management system\\complaints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA1BFB27-DAB2-496B-8502-EC028EA7B5D6}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\complaints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1BFB27-DAB2-496B-8502-EC028EA7B5D6}|Gym Management System\\Gym Management System.csproj|C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\gym management system\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1BFB27-DAB2-496B-8502-EC028EA7B5D6}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1BFB27-DAB2-496B-8502-EC028EA7B5D6}|Gym Management System\\Gym Management System.csproj|C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\gym management system\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA1BFB27-DAB2-496B-8502-EC028EA7B5D6}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1BFB27-DAB2-496B-8502-EC028EA7B5D6}|Gym Management System\\Gym Management System.csproj|C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\gym management system\\groupwst23dataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{FA1BFB27-DAB2-496B-8502-EC028EA7B5D6}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\groupwst23dataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1BFB27-DAB2-496B-8502-EC028EA7B5D6}|Gym Management System\\Gym Management System.csproj|C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\gym management system\\trainerreport.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1BFB27-DAB2-496B-8502-EC028EA7B5D6}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\trainerreport.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1BFB27-DAB2-496B-8502-EC028EA7B5D6}|Gym Management System\\Gym Management System.csproj|C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\gym management system\\trainerreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1BFB27-DAB2-496B-8502-EC028EA7B5D6}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\trainerreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1BFB27-DAB2-496B-8502-EC028EA7B5D6}|Gym Management System\\Gym Management System.csproj|C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\gym management system\\memberreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1BFB27-DAB2-496B-8502-EC028EA7B5D6}|Gym Management System\\Gym Management System.csproj|solutionrelative:gym management system\\memberreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 646,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Complaints.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\Gym Management System\\Complaints.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\Complaints.cs",
+              "ToolTip": "C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\Gym Management System\\Complaints.cs [Design]",
+              "RelativeToolTip": "Gym Management System\\Complaints.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T17:45:46.167Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminForm.cs",
+              "DocumentMoniker": "C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\Gym Management System\\AdminForm.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\AdminForm.cs",
+              "ToolTip": "C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\Gym Management System\\AdminForm.cs",
+              "RelativeToolTip": "Gym Management System\\AdminForm.cs",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAnwMoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T07:32:04.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\Gym Management System\\AdminForm.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\AdminForm.cs",
+              "ToolTip": "C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\Gym Management System\\AdminForm.cs [Design]",
+              "RelativeToolTip": "Gym Management System\\AdminForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T07:31:40.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TrainerReport.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\Gym Management System\\TrainerReport.Designer.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\TrainerReport.Designer.cs",
+              "ToolTip": "C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\Gym Management System\\TrainerReport.Designer.cs",
+              "RelativeToolTip": "Gym Management System\\TrainerReport.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T07:28:05.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TrainerReport.cs",
+              "DocumentMoniker": "C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\Gym Management System\\TrainerReport.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\TrainerReport.cs",
+              "ToolTip": "C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\Gym Management System\\TrainerReport.cs",
+              "RelativeToolTip": "Gym Management System\\TrainerReport.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAQwEsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T07:08:12.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GroupWst23DataSet.xsd",
+              "DocumentMoniker": "C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\Gym Management System\\GroupWst23DataSet.xsd",
+              "RelativeDocumentMoniker": "Gym Management System\\GroupWst23DataSet.xsd",
+              "ToolTip": "C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\Gym Management System\\GroupWst23DataSet.xsd",
+              "RelativeToolTip": "Gym Management System\\GroupWst23DataSet.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2026-11-22T14:22:34.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MemberReport.cs",
+              "DocumentMoniker": "C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\Gym Management System\\MemberReport.cs",
+              "RelativeDocumentMoniker": "Gym Management System\\MemberReport.cs",
+              "ToolTip": "C:\\Users\\Shama\\Downloads\\Gym Management System (3)\\Gym Management System (3)\\Gym Management System\\Gym Management System\\MemberReport.cs",
+              "RelativeToolTip": "Gym Management System\\MemberReport.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAtwF0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T07:57:39.453Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
