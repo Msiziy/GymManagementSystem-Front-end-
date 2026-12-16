@@ -211,7 +211,7 @@ The trainer interface supports training-related activities, including:
 
 ### Manager Dashboard
 
-![Manager dashboard](docs/screenshots/manager-dashboard.png)
+![Alt text](https://github.com/Msiziy/GymManagementSystem-Front-end-/blob/cd287053d8dbca268c688273d7651bd203106d54/ManagerHomePage.png)
 
 ### Membership Plan Management
 
