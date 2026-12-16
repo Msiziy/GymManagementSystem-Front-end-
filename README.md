@@ -213,13 +213,23 @@ The trainer interface supports training-related activities, including:
 
 ![Alt text](https://github.com/Msiziy/GymManagementSystem-Front-end-/blob/cd287053d8dbca268c688273d7651bd203106d54/ManagerHomePage.png)
 
-### Membership Plan Management
+### Reports
 
-![Membership plan management](docs/screenshots/membership-plan-management.png)
+![Alt text](https://github.com/Msiziy/GymManagementSystem-Front-end-/blob/af71cf56cee61df7ceaf56a96f223a585914758a/Reports.png)
+
+### Generated Reports
+
+![Alt text](https://github.com/Msiziy/GymManagementSystem-Front-end-/blob/af71cf56cee61df7ceaf56a96f223a585914758a/Generated%20Report.png)
+
+### Notifications
+
+![Alt text](https://github.com/Msiziy/GymManagementSystem-Front-end-/blob/af71cf56cee61df7ceaf56a96f223a585914758a/Notification.png)
 
 ### Password Reset
 
-![Password reset screen](docs/screenshots/password-reset.png)
+![Alt text](https://github.com/Msiziy/GymManagementSystem-Front-end-/blob/af71cf56cee61df7ceaf56a96f223a585914758a/Forgot%20Password.png)
+
+
 
 Additional screenshots for receptionist, trainer, member management, payment processing, training sessions, notifications and reports can be added to this section after checking that all displayed names, contact details and records are safe to publish.
 
