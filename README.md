@@ -233,6 +233,25 @@ The trainer interface supports training-related activities, including:
 
 Additional screenshots for receptionist, trainer, member management, payment processing, training sessions, notifications and reports can be added to this section after checking that all displayed names, contact details and records are safe to publish.
 
+## Demo Login Credentials
+
+The UKZN Gym Management System supports three user roles: Manager, Receptionist and Trainer.
+
+For demonstration purposes, dedicated test accounts are provided to allow users to explore the different role-based interfaces.
+
+| User Role | Email | Password |
+|---|---|---|
+| Manager | mahlangum@ukzn.ac.za | Madoda$Sport |
+| Receptionist |  siyandakhethelo5@gmail.com | Siyanda@2005 |
+| Trainer | yassenm@gmail.com | Gym@123 |
+
+**Important:**
+- These credentials are intended for demonstration purposes only.
+- They must be created in the demonstration database before use.
+- Each account provides access to functionality associated with its respective role.
+- Do not use these accounts or passwords in a production environment.
+
+
 ## Technology Stack
 
 | Technology | Purpose |
